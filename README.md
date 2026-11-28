@@ -6,7 +6,7 @@
 > *"Manual RTL sim + synthesis commands for the 50th time? Nope—put it on AutoPilot."* 🤖⚡
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="320" alt="Hardware matrix meme" />
+  <img src="https://api.memegen.link/images/success/One_command_for_RTL_sim/And_Yosys_synthesis_passes.png" width="320" alt="Hardware matrix meme" />
 </p>
 
 ---
