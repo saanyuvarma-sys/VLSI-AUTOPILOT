@@ -1,7 +1,7 @@
 # 🛠️ VLSI AutoPilot ✨🦋
 
-![Verilog](https://img.shields.io/badge/Verilog-0284C7?style=for-the-badge&logo=systemverilog&logoColor=white)
-![Yosys](https://img.shields.io/badge/Yosys-Open%20EDA-0EA5E9?style=for-the-badge)
+![Verilog](https://img.shields.io/badge/Verilog-F472B6?style=for-the-badge&logo=systemverilog&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys-Open%20EDA-C084FC?style=for-the-badge)
 
 > *"Why type 10 synthesis commands manually when a girl can put her RTL flow on AutoPilot?"* ✨⚡💅
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 🌿 About This Project
+## 🌸 About This Project
 
 **VLSI AutoPilot** is an automated RTL verification and **Yosys** synthesis framework built to make digital hardware workflows smooth, repeatable, and effortless—combining simulation checks with clean synthesis reporting. ✨
 
