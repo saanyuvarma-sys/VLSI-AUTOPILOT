@@ -1,4 +1,4 @@
-# VLSI AutoPilot
+# 🛠️ VLSI AutoPilot
 
 ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
 ![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=flat-square)
@@ -14,3 +14,7 @@ An automated RTL verification and Yosys synthesis framework designed to streamli
 - Automated Verilog compilation and testbench execution
 - RTL synthesis and gate-level netlist generation via Yosys
 - Structured simulation and synthesis summary reporting
+
+<p align="center">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="260" alt="VLSI-AUTOPILOT preview" />
+</p>
