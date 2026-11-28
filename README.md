@@ -6,7 +6,7 @@
 > *"Why type 10 synthesis commands manually when a girl can put her RTL flow on AutoPilot?"* ✨⚡💅
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="VLSI AutoPilot meme" />
+  <img src="https://api.memegen.link/images/success/Automated_RTL_sim_and_Yosys/Zero_manual_stress.png" width="260" alt="VLSI AutoPilot meme" />
 </p>
 
 ---
