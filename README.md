@@ -5,16 +5,16 @@
 
 An automated RTL verification and Yosys synthesis framework designed to streamline Verilog simulation, functional pass/fail checking, and synthesis reporting.
 
-## Overview
+## 📌 Overview
 
 **VLSI AutoPilot** standardizes the RTL-to-netlist workflow by automating compilation, testbench simulation, verification checks, and open-source Yosys synthesis reporting.
 
-## Key Capabilities
+## ✨ Key Capabilities
 
 - Automated Verilog compilation and testbench execution
 - RTL synthesis and gate-level netlist generation via Yosys
 - Structured simulation and synthesis summary reporting
 
 <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="260" alt="VLSI-AUTOPILOT preview" />
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="220" alt="VLSI-AUTOPILOT preview" />
 </p>
