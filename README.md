@@ -1,5 +1,8 @@
 # 🛠️ VLSI AutoPilot 🚀
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
 ![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=for-the-badge)
 
